@@ -10,6 +10,9 @@
   h2 { font-size: 19px; margin-top: 40px; color: #0F6E56; }
   .app { background: #f4f9f7; border-radius: 10px; padding: 16px 20px; margin: 12px 0; }
   .app b { font-size: 16px; }
+  .badge { display: inline-block; font-size: 11px; font-weight: bold; border-radius: 999px; padding: 2px 10px; margin-left: 8px; vertical-align: 2px; }
+  .badge.live { background: #1D9E75; color: #fff; }
+  .badge.soon { background: #e6e6e3; color: #6b6b66; }
   dt { font-weight: bold; margin-top: 16px; }
   dd { margin-left: 0; }
   footer { margin-top: 56px; font-size: 13px; color: #888; border-top: 1px solid #ddd; padding-top: 16px; }
@@ -19,13 +22,29 @@
 <body>
 <h1>Velox</h1>
 <p>Veloxは、スマレジをもっと簡単に使うためのアプリを開発しています。<br>
-「1つの機能を、簡単に、詰め込まずに」が設計方針です。</p>
+「1つの機能を、簡単に、詰め込まずに」が設計方針です。<br>
+どのアプリも、スマレジのデータに直結。入力作業なしで、必要な数字がLINEに届きます。</p>
 
 <h2>提供アプリ</h2>
 <div class="app">
-  <b>売上日報</b><br>
-  閉店後、今日の売上（売上合計・会計数・客単価）がLINEに自動で届きます。設定は初回のみ。<br>
+  <b>売上日報</b><span class="badge live">提供中</span><br>
+  閉店後、今日の売上（売上合計・会計数・客単価）が前日比・前年同日比つきでLINEに自動で届きます。週次・月次レポート、売れ筋ランキングも。設定は初回のみ。<br>
   <a href="./manual-uriage-nippo.html">📖 ご利用マニュアル（設定手順・トラブル解決）</a>
+</div>
+
+<h2>準備中のアプリ</h2>
+<p>以下は現在準備中です。公開までしばらくお待ちください。</p>
+<div class="app">
+  <b>スタッフ成績</b><span class="badge soon">準備中</span><br>
+  担当者別の売上・成績・歩合を自動で集計してLINEへ。スタッフのモチベーション管理と、歩合計算の手間ゼロに。
+</div>
+<div class="app">
+  <b>現金過不足ウォッチ</b><span class="badge soon">準備中</span><br>
+  レジ締めの現金過不足を毎日自動で記録。傾向・多店舗比較・異常アラートをLINEへ届け、ミスや不正の早期発見に。
+</div>
+<div class="app">
+  <b>売上予測カレンダー</b><span class="badge soon">準備中</span><br>
+  過去の同じ曜日の実績から翌日の売上・客数を予測してLINEへ。仕込み量・シフト・発注の目安づくりに。
 </div>
 
 <h2>よくあるご質問</h2>
@@ -34,8 +53,12 @@
   <dd>A. 初回にLINEの友だち追加と連携コードの送信を行うだけです。以後の操作は不要です。</dd>
   <dt>Q. LINEの料金はかかりますか？</dt>
   <dd>A. かかりません。通常のLINEアプリでそのまま受信できます。</dd>
+  <dt>Q. 入力作業は必要ですか？</dt>
+  <dd>A. 必要ありません。スマレジに記録されたデータを自動で読み取ってレポートを作成します（二重入力ゼロ）。</dd>
   <dt>Q. レポートが届きません。</dt>
-  <dd>A. LINE公式アカウント「売上日報」のブロック有無と、連携コードの送信がお済みかをご確認ください。解決しない場合は下記までご連絡ください。</dd>
+  <dd>A. ご利用アプリのLINE公式アカウントをブロックしていないか、連携コードの送信がお済みかをご確認ください。解決しない場合は下記までご連絡ください。</dd>
+  <dt>Q. スタッフや家族にも共有できますか？</dt>
+  <dd>A. できます。LINEグループに公式アカウントを招待すれば、グループへ配信できます（人数の制限はありません）。</dd>
   <dt>Q. 解約するとデータは消えますか？</dt>
   <dd>A. 売上データはスマレジ側に保存されているため、消えることはありません。</dd>
 </dl>
